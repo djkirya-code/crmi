@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мероприятия — ЦРМИ Павлодар</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/crmi.png" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- НАВИГАЦИЯ (та же, что и везде) -->
+  <nav class="nav">
+    <div class="nav-container">
+
+      <div class="burger" id="burger">
+        <span></span><span></span><span></span>
+      </div>
+
+      <div class="logo left-logo">
+        <a href="index.html">
+          <img src="images/cropped-logo.png" alt="">
+        </a>
+      </div>
+
+      <ul class="nav-list" id="nav-list">
+        <li><a href="index.html">Главная</a></li>
+
+        <li class="has-submenu">
+          <a href="#" class="submenu-toggle">О центре</a>
+          <ul class="submenu">
+            <li><a href="structure.html">Структура</a></li>
+            <li><a href="districts.html">Районные центры</a></li>
+          </ul>
+        </li>
+
+        <li><a href="courses.html">Курсы</a></li>
+        <li><a href="news.html">Новости</a></li>
+
+        <li class="has-submenu">
+          <a href="#" class="submenu-toggle">Галерея</a>
+          <ul class="submenu">
+            <li><a href="afisha.html">Афиши</a></li>
+            <li><a href="events.html" class="active">Мероприятия</a></li>
+          </ul>
+        </li>
+
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+
+      <div class="logo right-logo">
+        <a href="index.html">
+          <img src="images/cropped-logo-1.png" alt="">
+        </a>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- КОНТЕНТ -->
+  <main class="page-content">
+    <section class="page-header">
+      <h1>Мероприятия</h1>
+      <p>Фотографии и видео с мероприятий ЦРМИ Павлодар</p>
+    </section>
+
+    <section class="gallery-section">
+      <div id="full-events-gallery" class="gallery-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+        <div class="footer-container">
+            <p>crmi.kz © Все права защищены.</p>
+        </div>
+    </footer>
+
+
+  <!-- МОДАЛКА -->
+  <div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <img id="modal-img">
+    <video id="modal-video" controls></video>
+    <p id="modal-title"></p>
+  </div>
+
+  <!-- СКРИПТЫ -->
+  <script src="js/events.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

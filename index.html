@@ -9,62 +9,70 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Bebas+Neue&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/crmi.png" type="image/x-icon">
 </head>
 
 <body>
     <!-- Навигация -->
-   <nav class="nav">
-  <div class="nav-container">
+    <nav class="nav">
+        <div class="nav-container">
 
-    <!-- Бургер -->
-    <div class="burger" id="burger">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
+            <!-- Бургер -->
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
 
+            <!-- Левое лого -->
+            <div class="logo left-logo">
+                <a href="index.html">
+                    <img src="images/cropped-logo.png" alt="CRMI Павлодар" />
+                </a>
+            </div>
 
-    <!-- Левое лого -->
-    <div class="logo left-logo">
-      <a href="index.html">
-        <img src="images/cropped-logo.png" alt="CRMI Павлодар" />
-      </a>
-    </div>
+            <!-- Меню -->
+            <ul class="nav-list" id="nav-list">
+                <li><a href="index.html">Главная</a></li>
 
-    <!-- Меню -->
-    <ul class="nav-list" id="nav-list">
-      <li><a href="index.html">Главная</a></li>
-      <li class="has-submenu">
-        <a href="#" class="submenu-toggle">О центре</a>
-        <ul class="submenu">
-          <li><a href="structure.html">Структура</a></li>
-          <li><a href="districts.html">Районные центры</a></li>
-        </ul>
-      </li>
-      <li><a href="courses.html">Курсы</a></li>
-      <li><a href="news.html">Новости</a></li>
-      <li><a href="gallery.html">Галерея</a></li>
-      <li><a href="contacts.html">Контакты</a></li>
-    </ul>
+                <!-- Подменю "О центре" -->
+                <li class="has-submenu">
+                    <a href="#" class="submenu-toggle">О центре</a>
+                    <ul class="submenu">
+                        <li><a href="structure.html">Структура</a></li>
+                        <li><a href="districts.html">Районные центры</a></li>
+                    </ul>
+                </li>
 
-    <!-- Правое лого -->
-    <div class="logo right-logo">
-      <a href="index.html">
-        <img src="images/cropped-logo-1.png" alt="Павлодар" />
-      </a>
-    </div>
+                <li><a href="courses.html">Курсы</a></li>
+                <li><a href="news.html">Новости</a></li>
 
-    
-  </div>
-</nav>
+                <!-- Подменю "Галерея" -->
+                <li class="has-submenu">
+                    <a href="#" class="submenu-toggle">Галерея</a>
+                    <ul class="submenu">
+                        <li><a href="afisha.html">Афиши</a></li>
+                        <li><a href="events.html">Мероприятия</a></li>
+                    </ul>
+                </li>
 
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
 
+            <!-- Правое лого -->
+            <div class="logo right-logo">
+                <a href="index.html">
+                    <img src="images/cropped-logo-1.png" alt="Павлодар" />
+                </a>
+            </div>
 
+        </div>
+    </nav>
 
     <!-- Баннер -->
     <section class="banner">
         <div class="banner-slide">
-            <img src="images/banner.jpeg" alt="Баннер ЦРМИ">
+            <img src="images/banner.jpeg" alt="Баннер ЦРМИ" title="Центр развития молодежных инициатив">
         </div>
     </section>
 
@@ -146,10 +154,10 @@
     </section>
 
     <footer class="footer">
-  <div class="footer-container">
-    <p>crmi.kz © Все права защищены.</p>
-  </div>
-</footer>
+        <div class="footer-container">
+            <p>crmi.kz © Все права защищены.</p>
+        </div>
+    </footer>
 
 
     <!-- Модальное окно -->

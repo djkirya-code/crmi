@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Афиши — ЦРМИ Павлодар</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/crmi.png" type="image/x-icon">
+
+</head>
+
+<body>
+
+  <!-- Навигация -->
+  <nav class="nav">
+    <div class="nav-container">
+
+      <!-- Бургер -->
+      <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Левое лого -->
+      <div class="logo left-logo">
+        <a href="index.html">
+          <img src="images/cropped-logo.png" alt="CRMI Павлодар" />
+        </a>
+      </div>
+
+      <!-- Меню -->
+      <ul class="nav-list" id="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li class="has-submenu">
+          <a href="" class="submenu-toggle">О центре</a>
+          <ul class="submenu">
+            <li><a href="structure.html">Структура</a></li>
+            <li><a href="districts.html">Районные центры</a></li>
+          </ul>
+        </li>
+        <li><a href="courses.html">Курсы</a></li>
+        <li><a href="news.html">Новости</a></li>
+        <li class="has-submenu">
+          <a href="" class="submenu-toggle">Галерея</a>
+          <ul class="submenu">
+            <li><a href="afisha.html">Афиши</a></li>
+            <li><a href="events.html">Мероприятия</a></li>
+          </ul>
+        </li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+
+      <!-- Правое лого -->
+      <div class="logo right-logo">
+        <a href="index.html">
+          <img src="images/cropped-logo-1.png" alt="Павлодар" />
+        </a>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Заголовок страницы -->
+  <section class="page-header">
+    <h1>Афиши</h1>
+    <p>Все афиши и объявления Центра развития молодёжных инициатив</p>
+  </section>
+
+  <!-- Галерея афиш -->
+  <section class="gallery-section">
+    <div id="full-afisha-gallery" class="gallery"></div>
+  </section>
+
+  <footer class="footer">
+        <div class="footer-container">
+            <p>crmi.kz © Все права защищены.</p>
+        </div>
+    </footer>
+
+
+  <!-- Модальное окно -->
+  <div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img">
+    <video class="modal-video" id="modal-video" controls></video>
+    <p id="modal-title"></p>
+  </div>
+
+  <!-- Скрипты -->
+  <script src="js/afisha.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
